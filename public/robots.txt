@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muvia.vcsistemas.com/sitemap.xml

@@ -1,0 +1,66 @@
+
+/* MOTOTAXI REAL SOBRE LA PISTA */
+
+header.hero {
+    position: relative;
+    z-index: 2;
+    overflow: visible;
+}
+
+.torito-container {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.torito-img {
+    width: 520px;
+    max-width: 90%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    animation: entradaTorito 1.5s ease;
+}
+
+@keyframes entradaTorito {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Contenedor del mototaxi */
+.torito-container {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    width: 480px;
+    max-width: 80%;
+    z-index: 20;
+}
+
+/* Imagen del mototaxi */
+.torito-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    animation: conducir 5s ease-in-out infinite alternate;
+}
+
+/* Movimiento por la pista */
+@keyframes conducir {
+    from {
+        transform: translateX(-100px);
+    }
+
+    to {
+        transform: translateX(100px);
+    }
+}
